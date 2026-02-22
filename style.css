@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+body{
+    background-image: url(./img/Kung\ fu.webp);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+}
+
+form{
+    width: 400px;
+    height: 500px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(1opx);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    color: #022031;
+    text-align: center;
+    border-radius: 30px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 40px;
+}
+
+form .data {
+    width: 100%;
+    height: 50px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid white;
+    margin-bottom: 30px;
+    font-size: 17px;
+    color: #022031;
+}
+
+form.data::placeholder{
+    color: white;
+    transition: 0.5s ease;
+}
+
+form .data:hover::placeholder{
+    transform: translateY(-20px);
+}
+
+form .fa-solid{
+    position: relative;
+    bottom: 60px;
+    left: 140px;
+}
+
+form .check{
+    display: flex;
+    justify-content: center;
+    column-gap: 5px;
+}
+
+form button {
+    background-color: white;
+    width: 100%;
+    color: #01090e;
+    border: none;
+    outline: none;
+    height: 45px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+a{
+    width: 100%;
+    color: #01090e;
+    border: none;
+    outline: none;
+    height: 45px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.5s;
+    text-decoration: #022031;
+}
+
+form p{
+    font-size: 15px;
+}
